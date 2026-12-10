@@ -11,7 +11,9 @@ st.title("Student Performance Analytics and Management System")
 base_dir = os.path.dirname(os.path.abspath(__file__))
 db_path = os.path.join(base_dir, "student_performance.db")
 
-df = pd.read_csv('/Users/diya/Desktop/diya/mca/2nd/python/labpy/spf.csv')
+csv_path = os.path.join(base_dir, "spf.csv")
+
+df = pd.read_csv(csv_path)
 
 missing_before = df.isnull().sum()
 for col in df.columns:
